@@ -1,0 +1,23 @@
+[
+    {
+        "ref_id": "REG-2026-3CA287",
+        "submitted_at": "28 Dec 2026, 03:46 AM IST",
+        "full_name": "Prajjwal Kumar",
+        "email": "kumarprajjwal94@gmail.com",
+        "phone": "9931779172",
+        "dob": "2006-11-20",
+        "gender": "Male",
+        "blood_group": "A+",
+        "usn": "1BI24CS150",
+        "program": "B.E. Computer Science &amp; Engineering",
+        "semester": "5th Semester",
+        "college": "Bangalore Institute of Technology, Bengaluru",
+        "cgpa": "8.89",
+        "track": "Full-Stack Web Development",
+        "mode": "Hybrid",
+        "skills": "HTML/CSS/JS, PHP &amp; MySQL, C / Rust Systems, AI / RAG",
+        "city": "Bengaluru, Karnataka",
+        "address": "No. 42, 3rd Cross Road, Sudhama Nagar, Shanti Nagar, Bengaluru \u2013 560004",
+        "sop": "Interested in building responsive web applications, Linux systems tooling, and applied AI projects through hands-on workshops and collaborative labs."
+    }
+]
